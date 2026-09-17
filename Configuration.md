@@ -44,4 +44,4 @@ Whether to log our debug messages or not. Added in 2.0.0.
 **Default**: `false`
 
 > [!NOTE]  
-> The log messages are very noisy and are intended to help with debugging issues. This should be turned on to help diagnose problems.
+> The log messages are very noisy and are intended to help with debugging issues. This should only be turned on to help diagnose problems such as lunchboxes failing to auto-eat, spoilage rates not being applied, etc. Log messages will be placed in server-debug.txt
