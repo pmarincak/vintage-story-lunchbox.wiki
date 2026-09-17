@@ -1,6 +1,6 @@
-## Version 1.4.x+
+## Configuration File
 
-A server-side configuration file is available called `lunchbox_config.json` and contains the following values.
+A server-side configuration file has been available since Version 1.4.x+ called `lunchbox_config.json` and contains the following values.
 
 ### minimum_satiety
 
@@ -36,3 +36,12 @@ Whether the cooler auto-eats or not. For people who want perish rate multipliers
 Whether the temporal backpack auto-eats or not. For people who want perish rate multipliers without auto-eating.
 
 **Default**: `true`
+
+### enable_logger
+
+Whether to log our debug messages or not. Added in 2.0.0.
+
+**Default**: `false`
+
+> [!NOTE]  
+> The log messages are very noisy and are intended to help with debugging issues. This should be turned on to help diagnose problems.
